@@ -1,0 +1,24 @@
+{
+  "id": "uni-000-05",
+  "category": "unit",
+  "name": "Mandioca Brava do Jardim Secreto",
+  "serial": "000-05",
+  "subtypes": [
+    "Jardim Secreto",
+    "Conto"
+  ],
+  "effect": "Você pode ter qualquer número de Mandioca Brava do Jardim Secreto no seu Baralho.\n\nQuando esta unidade causar dano a uma Unidade ou Jogador: coloque 1 Marcador de Veneno naquele alvo.\n\n(Marcadores de Veneno causam 1 de dano ao PdS de uma unidade ou ao PdV de um jogador ao final de cada turno, para cada Marcador de Veneno.)",
+  "range": "melee",
+  "attack": 1,
+  "health": 1,
+  "attackArrows": [
+    "NW",
+    "NE"
+  ],
+  "placeArrows": [
+    "N"
+  ],
+  "image": "images/units/uni-000-05-a3ac2cc0.png",
+  "rev": 1,
+  "updatedAt": "2026-12-10T09:51:42.821Z"
+}
