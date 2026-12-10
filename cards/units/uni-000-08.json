@@ -1,0 +1,22 @@
+{
+  "id": "uni-000-08",
+  "category": "unit",
+  "name": "Eli, a Bibliotecária",
+  "serial": "000-08",
+  "subtypes": [
+    "Escritora"
+  ],
+  "effect": "Sempre que você comprar ou exilar uma carta pela primeira vez em cada turno:",
+  "range": "melee",
+  "attack": 1,
+  "health": 2,
+  "attackArrows": [
+    "N"
+  ],
+  "placeArrows": [
+    "N"
+  ],
+  "image": "images/units/uni-000-08-3724a9e9.png",
+  "rev": 1,
+  "updatedAt": "2026-12-10T10:08:52.004Z"
+}
