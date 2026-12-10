@@ -4,7 +4,8 @@
   "name": "Eli, Leitora Assídua",
   "serial": "000-01",
   "subtypes": [
-    "Escritora"
+    "Escritora",
+    "Conto"
   ],
   "effect": "Você pode olhar a carta no topo do seu baralho a qualquer momento.\n\nSempre que você comprar uma carta: coloque 1 Marcador de Página nesta unidade.\n\nEsta Unidade recebe +1 PdA para cada Marcador de Página nela.\n\n[Súbto] Remova 3 Marcadores de Página desta únidade; joque a carta do topo do seu baralho.",
   "range": "melee",
@@ -17,6 +18,6 @@
     "NE"
   ],
   "image": "images/units/uni-000-01-3fdfef88.png",
-  "rev": 3,
-  "updatedAt": "2026-12-10T09:43:30.950Z"
+  "rev": 4,
+  "updatedAt": "2026-12-10T09:44:15.780Z"
 }
