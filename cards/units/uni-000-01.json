@@ -7,6 +7,7 @@
     "Escritora"
   ],
   "effect": "Você pode olhar a carta no topo do seu baralho a qualquer momento.\n\nSempre que você comprar uma carta: coloque 1 Marcador de Página nesta unidade.\n\nEsta Unidade recebe +1 PdA para cada Marcador de Página nela.\n\n[Súbto] Remova 3 Marcadores de Página desta únidade; joque a carta do topo do seu baralho.",
+  "range": "melee",
   "attack": 1,
   "health": 2,
   "attackArrows": [
@@ -16,6 +17,6 @@
     "NE"
   ],
   "image": "images/units/uni-000-01-3fdfef88.png",
-  "rev": 2,
-  "updatedAt": "2026-12-10T09:02:44.134Z"
+  "rev": 3,
+  "updatedAt": "2026-12-10T09:43:30.950Z"
 }
