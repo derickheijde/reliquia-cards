@@ -1,5 +1,5 @@
 {
-  "version": 1796912647093,
+  "version": 1796912702120,
   "cards": [
     {
       "id": "uni-000-01",
@@ -227,6 +227,32 @@
       "image": "images/units/uni-000-08-3724a9e9.png",
       "rev": 1,
       "updatedAt": "2026-12-10T10:08:52.004Z"
+    },
+    {
+      "id": "pro-000-10",
+      "category": "protagonist",
+      "name": "Seis, a Primeira dos Zeros",
+      "serial": "000-10",
+      "subtypes": [
+        "Zero"
+      ],
+      "effect": "Quando esta unidade entrar em campo: procure 1 Barril de Óleo em seu baralho, revele-o e coloque em campo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.\n\nSempre que outra unidade Zero entrar em campo sob seu controle, se você controlar ao menos 1 Barril de Óleo: crie 1 ficha cópia de Barril de Óleo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.",
+      "range": "melee",
+      "attack": 1,
+      "health": 3,
+      "attackArrows": [
+        "NW",
+        "NE"
+      ],
+      "placeArrows": [
+        "NW",
+        "NE",
+        "SE",
+        "SW"
+      ],
+      "image": "images/protagonists/pro-000-10-55684e57.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T14:25:00.442Z"
     }
   ]
 }
