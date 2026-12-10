@@ -1,5 +1,5 @@
 {
-  "version": 1796893365600,
+  "version": 1796893717702,
   "cards": [
     {
       "id": "uni-000-01",
@@ -21,6 +21,32 @@
       "image": "images/units/uni-000-01-3fdfef88.png",
       "rev": 2,
       "updatedAt": "2026-12-10T09:02:44.134Z"
+    },
+    {
+      "id": "uni-000-11",
+      "category": "unit",
+      "name": "Barril de Óleo",
+      "serial": "000-11",
+      "subtypes": [
+        "Construção"
+      ],
+      "effect": "Construção Fixa.\n\nQuando esta unidade for destruída: ela explode e causa 1 de dano a cada casa que ela aponta. Somente o oponente e as unidades que ele controla são afetados.\n\nSe outro Barril de Óleo sofrer dano causado por esta explosão, ele é imediatamente destruído e, ao ser destruído desta forma, explode, causando dano às casas que ele aponta igual à soma entre seu dano base (1) e o total de dano que ele sofreu com a explosão anterior.",
+      "attack": 0,
+      "health": 2,
+      "attackArrows": [
+        "N",
+        "NE",
+        "E",
+        "S",
+        "SE",
+        "SW",
+        "W",
+        "NW"
+      ],
+      "placeArrows": [],
+      "image": "images/units/uni-000-11-4a817325.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-10T09:08:35.814Z"
     }
   ]
 }
