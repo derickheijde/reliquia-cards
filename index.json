@@ -1,5 +1,5 @@
 {
-  "version": 1796893828586,
+  "version": 1796894111164,
   "cards": [
     {
       "id": "uni-000-01",
@@ -60,6 +60,23 @@
       "image": "images/abilities/hab-000-12-dc42bb85.png",
       "rev": 1,
       "updatedAt": "2026-12-10T09:10:10.159Z"
+    },
+    {
+      "id": "cam-000-03",
+      "category": "field",
+      "name": "Conto de 3 Atos",
+      "serial": "000-03",
+      "subtypes": [
+        "Conto"
+      ],
+      "effect": "Ato 1 — Introdução\nQuando Conto de 3 Atos entrar em campo: compre 1 carta.\n\nAto 2 — Confronto\nDurante a sua fase de batalha: cada unidade que você controla recebe +1 PdA para cada carta em sua mão.\n\nAto 3 — Desfecho\nNo iníucio da sua fase final, envie Conto de 3 Atos da sua zona de campo para o cemitério e escolha um:\n• Final Feliz: você compra 2 cartas e ganha 1 PdV para cada carta em sua mão.\n• Final Feliz: O oponente descarta 1 carta e perde 2 de PdV para cada carta na mão dele.",
+      "arrows": {
+        "up": false,
+        "down": true
+      },
+      "image": "images/fields/cam-000-03-96e2ea8b.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T09:15:09.126Z"
     }
   ]
 }
