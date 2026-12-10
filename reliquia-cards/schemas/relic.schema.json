@@ -1,0 +1,41 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Rel\u00edquia",
+    "type": "object",
+    "required": [
+        "id",
+        "category",
+        "name",
+        "serial",
+        "effect",
+        "image"
+    ],
+    "properties": {
+        "id": {
+            "type": "string"
+        },
+        "category": {
+            "const": "relic"
+        },
+        "name": {
+            "type": "string",
+            "maxLength": 60
+        },
+        "serial": {
+            "type": "string"
+        },
+        "effect": {
+            "type": "string",
+            "maxLength": 800
+        },
+        "image": {
+            "type": "string"
+        },
+        "rev": {
+            "type": "integer"
+        },
+        "updatedAt": {
+            "type": "string"
+        }
+    }
+}

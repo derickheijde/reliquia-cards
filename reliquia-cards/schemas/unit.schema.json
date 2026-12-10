@@ -1,0 +1,85 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Unidade",
+    "type": "object",
+    "required": [
+        "id",
+        "category",
+        "name",
+        "serial",
+        "effect",
+        "image",
+        "attack",
+        "health",
+        "attackArrows",
+        "placeArrows"
+    ],
+    "properties": {
+        "id": {
+            "type": "string"
+        },
+        "category": {
+            "const": "unit"
+        },
+        "name": {
+            "type": "string",
+            "maxLength": 60
+        },
+        "serial": {
+            "type": "string"
+        },
+        "effect": {
+            "type": "string",
+            "maxLength": 800
+        },
+        "image": {
+            "type": "string"
+        },
+        "rev": {
+            "type": "integer"
+        },
+        "updatedAt": {
+            "type": "string"
+        },
+        "attack": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "health": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "attackArrows": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+                "enum": [
+                    "N",
+                    "NE",
+                    "E",
+                    "SE",
+                    "S",
+                    "SW",
+                    "W",
+                    "NW"
+                ]
+            }
+        },
+        "placeArrows": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+                "enum": [
+                    "N",
+                    "NE",
+                    "E",
+                    "SE",
+                    "S",
+                    "SW",
+                    "W",
+                    "NW"
+                ]
+            }
+        }
+    }
+}
