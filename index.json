@@ -1,5 +1,5 @@
 {
-  "version": 1796894111164,
+  "version": 1796894203666,
   "cards": [
     {
       "id": "uni-000-01",
@@ -77,6 +77,19 @@
       "image": "images/fields/cam-000-03-96e2ea8b.png",
       "rev": 1,
       "updatedAt": "2026-12-10T09:15:09.126Z"
+    },
+    {
+      "id": "rel-000-09",
+      "category": "relic",
+      "name": "Conto do Jardim Secreto",
+      "serial": "000-09",
+      "subtypes": [
+        "Conto"
+      ],
+      "effect": "Quando esta relíquia for vinculada a uma unidade: adicione uma carta Conto do seu baralho à sua mão.\n\n[Súbto] Remova 4 marcadores entre quaisquer marcadores que você controla: designe uma Unidade que você controla; mova-a para qualquer lugar no campo.",
+      "image": "images/relics/rel-000-09-35fb9ccc.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T09:16:42.226Z"
     }
   ]
 }
