@@ -1,0 +1,21 @@
+{
+  "id": "uni-000-04",
+  "category": "unit",
+  "name": "Brócolis Ancião do Jardim Secreto",
+  "serial": "000-04",
+  "subtypes": [
+    "Jardim Secreto",
+    "Conto"
+  ],
+  "effect": "Sempre que você colocar um ou mais marcadores em alguma carta em campo ou em você, coloque um marcador adicional do mesmo tipo.\n\nRemova dois marcadores entre quaisquer marcadores que você controla: escolha uma carta no seu cemitério ou exílio; adicione essa carta à sua mão.",
+  "range": "melee",
+  "attack": 0,
+  "health": 3,
+  "attackArrows": [
+    "N"
+  ],
+  "placeArrows": [],
+  "image": "images/units/uni-000-04-a39cf38c.png",
+  "rev": 1,
+  "updatedAt": "2026-12-10T09:49:34.153Z"
+}
