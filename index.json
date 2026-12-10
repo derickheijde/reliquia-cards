@@ -1,5 +1,5 @@
 {
-  "version": 1796893717702,
+  "version": 1796893811880,
   "cards": [
     {
       "id": "uni-000-01",
@@ -47,6 +47,19 @@
       "image": "images/units/uni-000-11-4a817325.jpg",
       "rev": 1,
       "updatedAt": "2026-12-10T09:08:35.814Z"
+    },
+    {
+      "id": "hab-000-12",
+      "category": "ability",
+      "name": "FOGO!!!",
+      "serial": "000-12",
+      "subtypes": [
+        "Barril"
+      ],
+      "effect": "Designe uma unidade em campo; cause 1 de dano à unidade designada, ou 2 de dano se ela for uma construção.",
+      "image": "images/abilities/hab-000-12-dc42bb85.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T09:10:10.159Z"
     }
   ]
 }
