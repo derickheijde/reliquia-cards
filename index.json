@@ -1,5 +1,5 @@
 {
-  "version": 1796912789898,
+  "version": 1796912816394,
   "cards": [
     {
       "id": "uni-000-01",
@@ -230,6 +230,29 @@
       "image": "images/protagonists/pro-000-10-55684e57.png",
       "rev": 1,
       "updatedAt": "2026-12-10T14:25:00.442Z"
+    },
+    {
+      "id": "pro-000-02",
+      "category": "protagonist",
+      "name": "Eli, Escritora de Contos",
+      "serial": "000-02",
+      "subtypes": [
+        "Escritora",
+        "Conto"
+      ],
+      "effect": "[Súbto] Uma vez por turno, você pode exilar uma carta de qualquer cemitério. Se fizer isso, coloque 1 Marcador de Rascunho nesta carta.\n\nPara cada Marcador de Rascunho nesta carta, as unidades controladas pelo oponente perdem 1 PdA.\n\nDurante o seu turno, você pode remover 3 Marcadores de Rascunho desta carta: crie uma ficha de Conto de 3 Atos e coloque-a em sua zona de campo.",
+      "range": "melee",
+      "attack": 1,
+      "health": 2,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [
+        "S"
+      ],
+      "image": "images/protagonists/pro-000-02-ad2749f1.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T14:26:54.784Z"
     }
   ]
 }
