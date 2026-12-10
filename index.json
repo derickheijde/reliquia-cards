@@ -1,5 +1,5 @@
 {
-  "version": 1796896304414,
+  "version": 1796896845287,
   "cards": [
     {
       "id": "uni-000-01",
@@ -188,6 +188,27 @@
       "image": "images/units/uni-000-05-a3ac2cc0.png",
       "rev": 1,
       "updatedAt": "2026-12-10T09:51:42.821Z"
+    },
+    {
+      "id": "uni-000-06",
+      "category": "unit",
+      "name": "Sir Pinguicus Secundos do Jardim Secreto",
+      "serial": "000-06",
+      "subtypes": [
+        "Jardim Secreto",
+        "Conto"
+      ],
+      "effect": "Sempre que outra unidade que você controla for enviada do campo para o cemitério durante a fase de batalha: coloque 1 Marcador de Bravura nesta unidade.\n\nEsta unidade recebe +1 PdA para cada Marcador de Bravura nela.\n\nQuando o PdS desta unidade chegaria a zero: em vez disso, recupere 1 PdS e remova 1 Marcador de Bravura desta unidade.",
+      "range": "melee",
+      "attack": 1,
+      "health": 1,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [],
+      "image": "images/units/uni-000-06-c8c1782c.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T10:00:43.248Z"
     }
   ]
 }
