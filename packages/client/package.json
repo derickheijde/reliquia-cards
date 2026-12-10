@@ -1,0 +1,22 @@
+{
+  "name": "@boteco/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "build:check": "tsc -p tsconfig.json && vite build"
+  },
+  "dependencies": {
+    "@boteco/shared": "*",
+    "socket.io-client": "^4.8.1",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
