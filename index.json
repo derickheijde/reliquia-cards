@@ -1,5 +1,5 @@
 {
-  "version": 1796896845287,
+  "version": 1796897129463,
   "cards": [
     {
       "id": "uni-000-01",
@@ -209,6 +209,27 @@
       "image": "images/units/uni-000-06-c8c1782c.png",
       "rev": 1,
       "updatedAt": "2026-12-10T10:00:43.248Z"
+    },
+    {
+      "id": "uni-000-07",
+      "category": "unit",
+      "name": "Dragão Vegetariano do Jardim Secreto",
+      "serial": "000-07",
+      "subtypes": [
+        "Jardim Secreto",
+        "Conto"
+      ],
+      "effect": "[Súbto] Você pode colocar esta unidade em campo apenas de forma adicional na direção de uma de suas Setas de Posicionamento.\n\nQuando esta Unidade entrar em campo: cause 1de dano a todas as unidades em campo.\n\nNo final do turno, retorne esta unidade ao seu baralho e, depois, em baralhe.",
+      "range": "melee",
+      "attack": 3,
+      "health": 3,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [],
+      "image": "images/units/uni-000-07-3aa8d1db.png",
+      "rev": 1,
+      "updatedAt": "2026-12-10T10:05:27.757Z"
     }
   ]
 }
