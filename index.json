@@ -1,5 +1,5 @@
 {
-  "version": 1796994712760,
+  "version": 1796994825313,
   "cards": [
     {
       "id": "uni-000-11",
@@ -550,6 +550,19 @@
       "image": "images/protagonists/pro-000-28-2e6b56c9.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T13:11:51.452Z"
+    },
+    {
+      "id": "hab-000-29",
+      "category": "ability",
+      "name": "Comiseração do Autômato",
+      "serial": "000-29",
+      "subtypes": [
+        "Autômato"
+      ],
+      "effect": "Dobre o PdA atual de todas as unidades Autômatos que você controla, mas destrua-as no final da fase de batalha.",
+      "image": "images/abilities/hab-000-29-3940735b.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T13:13:44.020Z"
     }
   ]
 }
