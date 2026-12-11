@@ -1,5 +1,5 @@
 {
-  "version": 1796996069059,
+  "version": 1796996115821,
   "cards": [
     {
       "id": "uni-000-11",
@@ -369,10 +369,10 @@
       "subtypes": [
         "Pixie"
       ],
-      "effect": "Adicione uma carta Pixie do seu baralho à sua mão.\n\nCaso não haja nenhuma carta aplicável para a habilidade acima: Designe uma carta Pixie em seu cemitério; coloque de volta no seu baralho e, depois, embaralhe.",
+      "effect": "Adicione uma carta Pixie do seu baralho à sua mão.\n\nCaso não haja nenhuma carta aplicável para a habilidade acima: Designe uma carta Pixie em seu cemitério; coloque de volta no seu baralho e, depois, embaralhe e compre uma carta.",
       "image": "images/abilities/hab-000-18-469d71aa.jpg",
-      "rev": 2,
-      "updatedAt": "2026-12-11T12:30:57.655Z"
+      "rev": 3,
+      "updatedAt": "2026-12-11T13:35:14.164Z"
     },
     {
       "id": "hab-000-19",
