@@ -1,5 +1,5 @@
 {
-  "version": 1796996115821,
+  "version": 1796996299461,
   "cards": [
     {
       "id": "uni-000-11",
@@ -382,10 +382,10 @@
       "subtypes": [
         "Pixie"
       ],
-      "effect": "Esta habilidade poderá ser utilizada apenas se Pixie estiver em campo.\n\nDesigne uma unidade em campo: cause 1 de dano ao seu PdS.\n\nSe leona já tiver sido designada por seu oponente neste turno ou sofrido qualquer tipo de dano anteriormente a ativação da habilidade acima, em vez disso cause 1 de dano ao PdV de seu oponente e 1 de dano ao PdS de cada unidade que ele controla.",
+      "effect": "Designe uma unidade em campo: cause 2 de dano ao seu PdS.\n\nSe Leona já tiver sido designada por seu oponente neste turno ou sofrido qualquer tipo de dano anteriormente a ativação da habilidade acima, em vez disso cause 3 de dano ao PdV de seu oponente e 2 de dano ao PdS de cada unidade que ele controla.\n\nPixie Enfurecida poderá ser ativada apenas se Pixie estiver em campo e apenas uma vez por turno.",
       "image": "images/abilities/hab-000-19-6bb883a3.jpg",
-      "rev": 1,
-      "updatedAt": "2026-12-11T12:26:30.666Z"
+      "rev": 2,
+      "updatedAt": "2026-12-11T13:38:18.229Z"
     },
     {
       "id": "hab-000-20",
