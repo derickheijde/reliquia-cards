@@ -1,0 +1,20 @@
+{
+  "id": "pro-000-16",
+  "category": "protagonist",
+  "name": "Sarakiel",
+  "serial": "000-16",
+  "subtypes": [],
+  "effect": "No final de cada turno, você pode exilar uma Relíquia do seu baralho.\n\nNo começo de cada fase de batalha: você pode designar uma relíquia em qualquer exílio: vincule a esta unidade.",
+  "range": "melee",
+  "attack": 1,
+  "health": 2,
+  "attackArrows": [
+    "N"
+  ],
+  "placeArrows": [
+    "E"
+  ],
+  "image": "images/protagonists/pro-000-16-5b051c22.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-11T12:10:57.071Z"
+}
