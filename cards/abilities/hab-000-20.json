@@ -6,8 +6,8 @@
   "subtypes": [
     "Pixie"
   ],
-  "effect": "Esta habilidade poderá ser utilizada apenas se Pixie estiver em campo.\n\nDesigne uma unidade em campo: até o final do turno, previna todo o dano que ela sofreria.\n\nSe a unidade designada for Leona: até o final do turno, ela também não é afetada pelas habilidades e efeitos de seu oponente.",
+  "effect": "Designe uma unidade em campo: até o final do turno, previna todo o dano que ela sofreria.\n\nSe a unidade designada for Leona: até o final do turno, ela também não é afetada pelas habilidades e efeitos de seu oponente.",
   "image": "images/abilities/hab-000-20-142de680.jpg",
-  "rev": 1,
-  "updatedAt": "2026-12-11T12:30:38.473Z"
+  "rev": 2,
+  "updatedAt": "2026-12-11T13:39:17.026Z"
 }
