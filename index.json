@@ -1,5 +1,5 @@
 {
-  "version": 1796991992106,
+  "version": 1796992239814,
   "cards": [
     {
       "id": "uni-000-11",
@@ -387,6 +387,19 @@
       "image": "images/abilities/hab-000-19-6bb883a3.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T12:26:30.666Z"
+    },
+    {
+      "id": "hab-000-20",
+      "category": "ability",
+      "name": "Escudo Pixie",
+      "serial": "000-20",
+      "subtypes": [
+        "Pixie"
+      ],
+      "effect": "Esta habilidade poderá ser utilizada apenas se Pixie estiver em campo.\n\nDesigne uma unidade em campo: até o final do turno, previna todo o dano que ela sofreria.\n\nSe a unidade designada for Leona: até o final do turno, ela também não é afetada pelas habilidades e efeitos de seu oponente.",
+      "image": "images/abilities/hab-000-20-142de680.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T12:30:38.473Z"
     }
   ]
 }
