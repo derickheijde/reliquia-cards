@@ -1,5 +1,5 @@
 {
-  "version": 1796993422568,
+  "version": 1796993708316,
   "cards": [
     {
       "id": "uni-000-11",
@@ -486,6 +486,19 @@
       "image": "images/units/uni-000-24-f68c1d51.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T12:50:21.165Z"
+    },
+    {
+      "id": "hab-000-25",
+      "category": "ability",
+      "name": "Fabricação de Autômato",
+      "serial": "000-25",
+      "subtypes": [
+        "Autômato"
+      ],
+      "effect": "Devolva uma carta de sua mão para o seu baralho e embaralhe; compre uma carta e revele-a. Se ela for uma unidade Autômato: todas as suas unidades Autômatos em campo ganham 1/1 para cada outra unidade Autômato que você controlar.",
+      "image": "images/abilities/hab-000-25-2d2e7d39.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T12:55:06.962Z"
     }
   ]
 }
