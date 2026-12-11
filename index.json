@@ -1,5 +1,5 @@
 {
-  "version": 1796992239814,
+  "version": 1796992258773,
   "cards": [
     {
       "id": "uni-000-11",
@@ -367,13 +367,12 @@
       "name": "chamado Pixie",
       "serial": "000-18",
       "subtypes": [
-        "Familiar",
         "Pixie"
       ],
       "effect": "Adicione uma carta Pixie do seu baralho à sua mão.\n\nCaso não haja nenhuma carta aplicável para a habilidade acima: Designe uma carta Pixie em seu cemitério; coloque de volta no seu baralho e, depois, embaralhe.",
       "image": "images/abilities/hab-000-18-469d71aa.jpg",
-      "rev": 1,
-      "updatedAt": "2026-12-11T12:20:56.042Z"
+      "rev": 2,
+      "updatedAt": "2026-12-11T12:30:57.655Z"
     },
     {
       "id": "hab-000-19",
