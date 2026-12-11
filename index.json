@@ -1,5 +1,5 @@
 {
-  "version": 1796913061577,
+  "version": 1796990093280,
   "cards": [
     {
       "id": "uni-000-11",
@@ -250,6 +250,28 @@
       "image": "images/protagonists/pro-000-01-3fdfef88.png",
       "rev": 1,
       "updatedAt": "2026-12-10T14:28:02.869Z"
+    },
+    {
+      "id": "pro-000-13",
+      "category": "protagonist",
+      "name": "Mauro, Zero Três",
+      "serial": "000-13",
+      "subtypes": [
+        "Zero"
+      ],
+      "effect": "[Súbto] Designe uma unidade Zero que você controla; devolva-a para a sua mão e coloque esta em seu lugar, caso seja possível.\nEsta habilidade só pode ser utilizada uma vez por turno.\n\nQuando esta unidade entrar em campo: cause 1 de dano a uma unidade na direção de uma de suas setas de ataque, ou 2 de dano se for uma unidade do tipo construção.\n\nSe esta unidade retornar do campo para a mão: você pode colocar esta unidade em campo de forma adicional.\nEsta habilidade só pode ser utilizada uma vez por turno",
+      "range": "melee",
+      "attack": 1,
+      "health": 1,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [
+        "S"
+      ],
+      "image": "images/protagonists/pro-000-13-2e3891cd.webp",
+      "rev": 1,
+      "updatedAt": "2026-12-11T11:54:51.569Z"
     }
   ]
 }
