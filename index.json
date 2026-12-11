@@ -1,5 +1,5 @@
 {
-  "version": 1796991058417,
+  "version": 1796991432590,
   "cards": [
     {
       "id": "uni-000-11",
@@ -338,6 +338,28 @@
       "image": "images/protagonists/pro-000-16-5b051c22.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T12:10:57.071Z"
+    },
+    {
+      "id": "pro-000-17",
+      "category": "protagonist",
+      "name": "Leona",
+      "serial": "000-17",
+      "subtypes": [
+        "Leona"
+      ],
+      "effect": "Retire qualquer quantidade do PdS desta unidade e conceta 1 PdA para outras unidades que você controla até o mesmo número de PdS que você retirou com esta ativação.\n\nDescarte uma carta e compre uma carta; Leona ganha 1 PdA se a carta comprada for uma unidade ou 1 PdS se for de outro tipo.\nEsta habilidade de Leona só pode ser utilizada uma vez por turno.",
+      "range": "melee",
+      "attack": 0,
+      "health": 2,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [
+        "W"
+      ],
+      "image": "images/protagonists/pro-000-17-60cae06a.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T12:17:11.178Z"
     }
   ]
 }
