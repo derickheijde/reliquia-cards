@@ -1,5 +1,5 @@
 {
-  "version": 1796994825313,
+  "version": 1796994983634,
   "cards": [
     {
       "id": "uni-000-11",
@@ -563,6 +563,19 @@
       "image": "images/abilities/hab-000-29-3940735b.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T13:13:44.020Z"
+    },
+    {
+      "id": "rel-000-30",
+      "category": "relic",
+      "name": "Engrenagem Autômato",
+      "serial": "000-30",
+      "subtypes": [
+        "Engrenagem Autômato"
+      ],
+      "effect": "A unidade vinculada com esta relíquia perde suas habilidades e se torna um Autômato 1/1.",
+      "image": "images/relics/rel-000-30-84b9da2f.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T13:16:22.366Z"
     }
   ]
 }
