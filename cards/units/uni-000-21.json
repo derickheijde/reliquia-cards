@@ -7,9 +7,9 @@
     "Familiar",
     "Pixie"
   ],
-  "effect": "[Súbto] Se Leona estiver em campo: você pode colocar Pixie em campo de forma adicional à partir de sua mão.\n\nNo começo da fase de batalha: você pode designar uma unidade que você controla; vincule esta carta na unidade designada.\n\nUma unidade vinculada com Pixie ganha suas setas de ataque.\n\nSe Leona estiver vinculada com Pixie, ela se torna de especialidade À Distância.\n\nDurante a fase final, se pixie estiver vinculada a uma unidade: coloque em campo de forma adicional ou devolva para a sua mão em caso de impossibilidade",
+  "effect": "[Súbto] Você pode colocar Pixie em campo de forma adicional à partir de sua mão.\n\nNo começo da fase de batalha: você pode designar uma unidade que você controla; vincule esta carta na unidade designada.\n\nUma unidade vinculada com Pixie ganha +1/+1 bem como suas setas de ataque e, se esta unidade for Leona, ela se torna de especialidade À Distância.\n\nDurante a fase final, se pixie estiver vinculada a uma unidade: coloque em campo de forma adicional ou devolva para a sua mão em caso de impossibilidade",
   "range": "melee",
-  "attack": 0,
+  "attack": 1,
   "health": 1,
   "attackArrows": [
     "NW",
@@ -17,6 +17,6 @@
   ],
   "placeArrows": [],
   "image": "images/units/uni-000-21-da598558.jpg",
-  "rev": 1,
-  "updatedAt": "2026-12-11T12:37:56.454Z"
+  "rev": 2,
+  "updatedAt": "2026-12-11T13:34:27.469Z"
 }
