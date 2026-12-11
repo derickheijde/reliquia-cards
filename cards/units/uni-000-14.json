@@ -1,0 +1,23 @@
+{
+  "id": "uni-000-14",
+  "category": "unit",
+  "name": "Ricardo, Zero Cinco",
+  "serial": "000-14",
+  "subtypes": [
+    "Zero"
+  ],
+  "effect": "[Súbto] Designe uma unidade Zero que você controla; devolva-a para a sua mão e, se isso acontecer, coloque esta em seu lugar.\nEsta habilidade só pode ser utilizada uma vez por turno.\n\nSe uma unidade Zero que você controla na direção de uma das setas de posicionamento desta unidade fosse sofrer dano, em vez disso, redirecione todo o dano para esta unidade.",
+  "range": "melee",
+  "attack": 1,
+  "health": 3,
+  "attackArrows": [
+    "N"
+  ],
+  "placeArrows": [
+    "W",
+    "E"
+  ],
+  "image": "images/units/uni-000-14-3402f47f.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-11T13:49:58.725Z"
+}
