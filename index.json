@@ -1,5 +1,5 @@
 {
-  "version": 1796993916227,
+  "version": 1796994157423,
   "cards": [
     {
       "id": "uni-000-11",
@@ -512,6 +512,23 @@
       "image": "images/abilities/hab-000-26-0983a254.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T12:58:34.887Z"
+    },
+    {
+      "id": "cam-000-27",
+      "category": "field",
+      "name": "Fabrica de Autômato",
+      "serial": "000-27",
+      "subtypes": [
+        "autômato"
+      ],
+      "effect": "Sempre que uma unidade de seu oponente for enviada do campo para o cemitério: em seu lugar, crie uma ficha de unidade Autômato 1/1.\n\nQualquer unidade Autômato enviada para o cemitério retorna ao baralho em vez disso.",
+      "arrows": {
+        "up": true,
+        "down": false
+      },
+      "image": "images/fields/cam-000-27-3741f446.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T13:02:36.025Z"
     }
   ]
 }
