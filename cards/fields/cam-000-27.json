@@ -1,0 +1,17 @@
+{
+  "id": "cam-000-27",
+  "category": "field",
+  "name": "Fabrica de Autômato",
+  "serial": "000-27",
+  "subtypes": [
+    "autômato"
+  ],
+  "effect": "Sempre que uma unidade de seu oponente for enviada do campo para o cemitério: em seu lugar, crie uma ficha de unidade Autômato 1/1.\n\nQualquer unidade Autômato enviada para o cemitério retorna ao baralho em vez disso.",
+  "arrows": {
+    "up": true,
+    "down": false
+  },
+  "image": "images/fields/cam-000-27-3741f446.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-11T13:02:36.025Z"
+}
