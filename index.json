@@ -1,5 +1,5 @@
 {
-  "version": 1796993235954,
+  "version": 1796993258503,
   "cards": [
     {
       "id": "uni-000-11",
@@ -435,13 +435,14 @@
       "attack": 1,
       "health": 1,
       "attackArrows": [
-        "N",
+        "N"
+      ],
+      "placeArrows": [
         "E"
       ],
-      "placeArrows": [],
       "image": "images/units/uni-000-22-eef67739.jpg",
-      "rev": 1,
-      "updatedAt": "2026-12-11T12:44:42.783Z"
+      "rev": 2,
+      "updatedAt": "2026-12-11T12:47:37.040Z"
     },
     {
       "id": "uni-000-23",
