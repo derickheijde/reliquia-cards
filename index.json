@@ -1,5 +1,5 @@
 {
-  "version": 1796993084051,
+  "version": 1796993235954,
   "cards": [
     {
       "id": "uni-000-11",
@@ -442,6 +442,27 @@
       "image": "images/units/uni-000-22-eef67739.jpg",
       "rev": 1,
       "updatedAt": "2026-12-11T12:44:42.783Z"
+    },
+    {
+      "id": "uni-000-23",
+      "category": "unit",
+      "name": "Autômato #3",
+      "serial": "000-23",
+      "subtypes": [
+        "Autômato"
+      ],
+      "effect": "Quando esta unidade entrar em campo: designe uma carta Autômato no seu cemitério; adicione à sua mão.\n\nEsta unidade tem 1PdA adicional para cada unidade Autômato que você controlar em campo, além dela mesma.",
+      "range": "melee",
+      "attack": 1,
+      "health": 1,
+      "attackArrows": [
+        "N",
+        "NW"
+      ],
+      "placeArrows": [],
+      "image": "images/units/uni-000-23-0c0194aa.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T12:47:14.768Z"
     }
   ]
 }
