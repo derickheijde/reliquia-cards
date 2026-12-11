@@ -1,0 +1,21 @@
+{
+  "id": "pro-000-28",
+  "category": "protagonist",
+  "name": "Eva, O Primeiro Autômato",
+  "serial": "000-28",
+  "subtypes": [
+    "Autômato"
+  ],
+  "effect": "Você pode colocar esta unidade de forma adicional à partir da sua mão na zona apontada pela seta de posicionamento de uma unidade Autômato que você controla.\n\nSe esta unidade entrar em campo desta maneira: destrua todas as unidades autômato que você controla e cause dano ao PdV de seu oponente igual ao valor combinado do PdA que estas unidades tinham em campo e, depois, esta unidade ganha +1/+1 igual ao dano causado por esta ativação.",
+  "range": "melee",
+  "attack": 1,
+  "health": 1,
+  "attackArrows": [
+    "NW",
+    "NE"
+  ],
+  "placeArrows": [],
+  "image": "images/protagonists/pro-000-28-2e6b56c9.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-11T13:11:51.452Z"
+}
