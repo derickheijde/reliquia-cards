@@ -1,5 +1,5 @@
 {
-  "version": 1796993786013,
+  "version": 1796993916227,
   "cards": [
     {
       "id": "uni-000-11",
@@ -499,6 +499,19 @@
       "image": "images/abilities/hab-000-25-2d2e7d39.jpg",
       "rev": 2,
       "updatedAt": "2026-12-11T12:56:24.788Z"
+    },
+    {
+      "id": "hab-000-26",
+      "category": "ability",
+      "name": "Fabricação de Autômato",
+      "serial": "000-26",
+      "subtypes": [
+        "Autômato"
+      ],
+      "effect": "Coloque em campo por forma adicional uma ficha de unidade Autômato 1/1 para cada unidade Autômato que você controlar no momento desta ativação.",
+      "image": "images/abilities/hab-000-26-0983a254.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-11T12:58:34.887Z"
     }
   ]
 }
