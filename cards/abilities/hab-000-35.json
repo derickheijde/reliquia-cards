@@ -1,0 +1,13 @@
+{
+  "id": "hab-000-35",
+  "category": "ability",
+  "name": "Confronto Zero",
+  "serial": "000-35",
+  "subtypes": [
+    "Zero"
+  ],
+  "effect": "Retorne todas as Unidades Zero que você controla do campo para a sua mão: compre 1 carta para cada Unidade que retornar à sua mão por esta ativação.",
+  "image": "images/abilities/hab-000-35-1af40680.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-12T05:40:24.179Z"
+}
