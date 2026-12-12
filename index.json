@@ -1,5 +1,5 @@
 {
-  "version": 1797056530343,
+  "version": 1797057374043,
   "cards": [
     {
       "id": "uni-000-11",
@@ -713,10 +713,10 @@
       "subtypes": [
         "Zero"
       ],
-      "effect": "No início da sua Fase de Espera: você pode adicionar uma carta Zero do seu baralho à sua mão.",
+      "effect": "No início da Fase de Espera: você pode adicionar uma carta Zero do seu baralho à sua mão.",
       "image": "images/abilities/hab-000-38-dac5075e.jpg",
-      "rev": 1,
-      "updatedAt": "2026-12-12T06:22:09.046Z"
+      "rev": 2,
+      "updatedAt": "2026-12-12T06:36:12.749Z"
     }
   ]
 }
