@@ -6,7 +6,7 @@
   "subtypes": [
     "Autômato"
   ],
-  "effect": "Quando esta unidade entrar em campo: adicione uma carta Autômato do seu baralho à sua mão.\n\nEsta unidade tem 1PdA adicional para cada unidade Autômato que você controlar em campo, além dela mesma.",
+  "effect": "Você só pode controlar uma Unidade com o nome Autômato #2 em campo.\n\nQuando esta unidade entrar em campo: adicione uma carta Autômato do seu baralho à sua mão.\n\nEsta unidade tem 1PdA adicional para cada unidade Autômato que você controlar em campo, além dela mesma.",
   "range": "melee",
   "attack": 1,
   "health": 1,
@@ -17,6 +17,6 @@
     "E"
   ],
   "image": "images/units/uni-000-22-eef67739.jpg",
-  "rev": 2,
-  "updatedAt": "2026-12-11T12:47:37.040Z"
+  "rev": 3,
+  "updatedAt": "2026-12-12T06:48:03.757Z"
 }
