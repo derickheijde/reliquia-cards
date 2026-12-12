@@ -7,7 +7,7 @@
     "Construção Fixa",
     "Zero"
   ],
-  "effect": "Construção Fixa.\n\nQuando esta unidade for destruída: ela explode e causa 1 de dano a cada casa que ela aponta. Somente o oponente e as unidades que ele controla são afetados.\n\nSe outro Barril de Óleo sofrer dano causado por esta explosão, ele é imediatamente destruído e, ao ser destruído desta forma, explode, causando dano às casas que ele aponta igual à soma entre seu dano base (1) e o total de dano que ele sofreu com a explosão anterior.",
+  "effect": "Você pode colocar esta unidade de forma adicional à partir da sua mão em uma zona apontada pela seta de posicionamento Seis, a Primeira dos Zero que você controla.\n\nQuando esta unidade for destruída: ela explode e causa 1 de dano a cada casa que ela aponta. Somente o oponente e as unidades que ele controla são afetados.\n\nSe outro Barril de Óleo sofrer dano causado por esta explosão, ele é imediatamente destruído e, ao ser destruído desta forma, explode, causando dano às casas que ele aponta igual à soma entre seu dano base (1) e o total de dano que ele sofreu com a explosão anterior.",
   "range": "melee",
   "attack": 0,
   "health": 2,
@@ -23,6 +23,6 @@
   ],
   "placeArrows": [],
   "image": "images/units/uni-000-11-4a817325.jpg",
-  "rev": 5,
-  "updatedAt": "2026-12-12T06:11:44.310Z"
+  "rev": 6,
+  "updatedAt": "2026-12-12T06:38:12.234Z"
 }
