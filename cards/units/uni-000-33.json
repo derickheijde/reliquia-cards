@@ -1,0 +1,18 @@
+{
+  "id": "uni-000-33",
+  "category": "unit",
+  "name": "Zero Oito",
+  "serial": "000-33",
+  "subtypes": [
+    "Zero"
+  ],
+  "effect": "Você só pode controlar uma Unidade com o nome Zero Oito em campo.\n\nDesigne uma Unidade Zero que você controla; devolva-a para a sua mão e, se isso acontecer, coloque esta Unidade em campo, na mesma casa da Unidade devolvida.\n\nSe esta Unidade retornar do campo diretamente para a sua mão: designe uma Unidade em campo; cause 1 de dano àquela Unidade e, se ela for destruída por este dano, você pode colocar esta Unidade em campo de Forma Adicional.",
+  "range": "melee",
+  "attack": 1,
+  "health": 2,
+  "attackArrows": [],
+  "placeArrows": [],
+  "image": "images/units/uni-000-33-c7916a4d.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-12T05:20:56.174Z"
+}
