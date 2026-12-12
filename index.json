@@ -1,5 +1,5 @@
 {
-  "version": 1797051309983,
+  "version": 1797052081866,
   "cards": [
     {
       "id": "uni-000-11",
@@ -590,6 +590,29 @@
       "image": "images/relics/rel-000-31-2ce73080.jpg",
       "rev": 1,
       "updatedAt": "2026-12-12T04:55:08.714Z"
+    },
+    {
+      "id": "uni-000-32",
+      "category": "unit",
+      "name": "Membro Zero Honorário",
+      "serial": "000-32",
+      "subtypes": [
+        "Zero"
+      ],
+      "effect": "[Súbito] Você pode colocar esta Unidade em campo de Forma Adicional ao retornar uma Unidade que você controla do campo diretamente para a sua mão.\n\nSe esta Unidade retornar do campo diretamente para a sua mão: você pode designar uma Unidade controlada pelo oponente; cause 1 de dano àquela Unidade.",
+      "range": "melee",
+      "attack": 0,
+      "health": 1,
+      "attackArrows": [
+        "NE",
+        "NW"
+      ],
+      "placeArrows": [
+        "N"
+      ],
+      "image": "images/units/uni-000-32-a359fae6.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-12T05:08:00.627Z"
     }
   ]
 }
