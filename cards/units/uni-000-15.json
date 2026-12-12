@@ -6,7 +6,7 @@
   "subtypes": [
     "Zero"
   ],
-  "effect": "[Súbto] Designe uma unidade Zero que você controla; devolva-a para a sua mão e, se isso acontecer, coloque esta em seu lugar.\nEsta habilidade só pode ser utilizada uma vez por turno.\n\nQuando esta unidade entrar em campo, designe uma unidade que seu oponente controla que esteja apontada por uma seta te ataque de uma unidade Zero que você controla; cause 1 de dano a ela e rotacione aquela unidade na direção de sua escolha.",
+  "effect": "Você só pode controar uma Unidade Toni, Zero Quatro em campo.\n\n[Súbto] Designe uma unidade Zero que você controla; devolva-a para a sua mão e, se isso acontecer, coloque esta em seu lugar.\nEsta habilidade só pode ser utilizada uma vez por turno.\n\nQuando esta unidade entrar em campo, designe uma unidade que seu oponente controla que esteja apontada por uma seta te ataque de uma unidade Zero que você controla; cause 1 de dano a ela e rotacione aquela unidade na direção de sua escolha.",
   "range": "melee",
   "attack": 1,
   "health": 1,
@@ -18,6 +18,6 @@
     "NE"
   ],
   "image": "images/units/uni-000-15-7833df9d.jpg",
-  "rev": 1,
-  "updatedAt": "2026-12-11T12:06:24.311Z"
+  "rev": 2,
+  "updatedAt": "2026-12-12T05:22:09.340Z"
 }
