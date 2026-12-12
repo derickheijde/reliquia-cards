@@ -6,10 +6,10 @@
   "subtypes": [
     "Zero"
   ],
-  "effect": "Quando esta unidade entrar em campo: procure 1 Barril de Óleo em seu baralho, revele-o e coloque em campo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.\n\nSempre que outra unidade Zero entrar em campo sob seu controle, se você controlar ao menos 1 Barril de Óleo: crie 1 ficha cópia de Barril de Óleo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.",
+  "effect": "Quando esta unidade entrar em campo: procure 1 Barril de Óleo em seu baralho, revele-o e coloque em campo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.\n\nSempre que outra unidade Zero entrar em campo sob seu controle, se você controlar ao menos 1 Barril de Óleo: crie 1 ficha de Barril de Óleo na direção de uma das setas de posicionamento de Seis, a Primeira dos Zeros.",
   "range": "melee",
   "attack": 1,
-  "health": 3,
+  "health": 2,
   "attackArrows": [
     "NW",
     "NE"
@@ -21,6 +21,6 @@
     "SW"
   ],
   "image": "images/protagonists/pro-000-10-55684e57.png",
-  "rev": 1,
-  "updatedAt": "2026-12-10T14:25:00.442Z"
+  "rev": 2,
+  "updatedAt": "2026-12-12T06:12:50.876Z"
 }
