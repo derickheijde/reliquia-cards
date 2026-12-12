@@ -1,7 +1,7 @@
 {
   "id": "uni-000-32",
   "category": "unit",
-  "name": "Membro Zero Honorário",
+  "name": "Membro Zero Honorário #1",
   "serial": "000-32",
   "subtypes": [
     "Zero"
@@ -18,6 +18,6 @@
     "N"
   ],
   "image": "images/units/uni-000-32-a359fae6.jpg",
-  "rev": 1,
-  "updatedAt": "2026-12-12T05:08:00.627Z"
+  "rev": 2,
+  "updatedAt": "2026-12-12T05:26:16.259Z"
 }
