@@ -8,13 +8,13 @@
   ],
   "effect": "Quando uma Unidade Zero for colocada em campo por Forma Adicional: você pode colocar esta carta em campo por Forma Adicional a partir da sua mão.",
   "range": "melee",
-  "attack": 0,
+  "attack": 1,
   "health": 1,
   "attackArrows": [
     "N"
   ],
   "placeArrows": [],
   "image": "images/units/uni-000-34-869225e4.jpg",
-  "rev": 1,
-  "updatedAt": "2026-12-12T05:28:08.557Z"
+  "rev": 2,
+  "updatedAt": "2026-12-12T05:28:37.974Z"
 }
