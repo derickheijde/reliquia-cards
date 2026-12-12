@@ -1,5 +1,5 @@
 {
-  "version": 1797054640200,
+  "version": 1797055489273,
   "cards": [
     {
       "id": "uni-000-11",
@@ -681,6 +681,29 @@
       "image": "images/fields/cam-000-36-ded71a0c.jpg",
       "rev": 1,
       "updatedAt": "2026-12-12T05:50:38.806Z"
+    },
+    {
+      "id": "uni-000-37",
+      "category": "unit",
+      "name": "Base Rápida",
+      "serial": "000-37",
+      "subtypes": [
+        "Construção Fixa",
+        "Zero"
+      ],
+      "effect": "Você pode colocar esta Unidade em campo por Forma Adicional, a partir da sua mão, em uma zona apontada pela Seta de Posicionamento de uma Unidade Zero que você controla, exceto Base Rápida.\n\nEsta Unidade não pode retornar do campo diretamente para a sua mão.",
+      "attack": 0,
+      "health": 1,
+      "attackArrows": [],
+      "placeArrows": [
+        "NW",
+        "NE",
+        "SE",
+        "SW"
+      ],
+      "image": "images/units/uni-000-37-5496b154.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-12T06:04:47.858Z"
     }
   ]
 }
