@@ -1,5 +1,5 @@
 {
-  "version": 1797053178630,
+  "version": 1797053289938,
   "cards": [
     {
       "id": "uni-000-11",
@@ -631,6 +631,26 @@
       "image": "images/units/uni-000-33-c7916a4d.jpg",
       "rev": 1,
       "updatedAt": "2026-12-12T05:20:56.174Z"
+    },
+    {
+      "id": "uni-000-34",
+      "category": "unit",
+      "name": "Membro Zero Honorário #2",
+      "serial": "000-34",
+      "subtypes": [
+        "Zero"
+      ],
+      "effect": "Quando uma Unidade Zero for colocada em campo por Forma Adicional: você pode colocar esta carta em campo por Forma Adicional a partir da sua mão.",
+      "range": "melee",
+      "attack": 0,
+      "health": 1,
+      "attackArrows": [
+        "N"
+      ],
+      "placeArrows": [],
+      "image": "images/units/uni-000-34-869225e4.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-12T05:28:08.557Z"
     }
   ]
 }
