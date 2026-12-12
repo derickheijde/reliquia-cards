@@ -1,0 +1,13 @@
+{
+  "id": "rel-000-31",
+  "category": "relic",
+  "name": "Braçadeira de Membro Honorário",
+  "serial": "000-31",
+  "subtypes": [
+    "Zero"
+  ],
+  "effect": "A Unidade vinculada a esta Relíquia torna-se um Zero e recebe +1 PdA.\n\nSe a Unidade vinculada a esta Relíquia retornar do campo diretamente para a sua mão: devolva esta Relíquia à sua mão em vez de enviá-la ao cemitério.",
+  "image": "images/relics/rel-000-31-2ce73080.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-12T04:55:08.714Z"
+}
