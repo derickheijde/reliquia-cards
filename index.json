@@ -1,5 +1,5 @@
 {
-  "version": 1797055972227,
+  "version": 1797056530343,
   "cards": [
     {
       "id": "uni-000-11",
@@ -704,6 +704,19 @@
       "image": "images/units/uni-000-37-5496b154.jpg",
       "rev": 1,
       "updatedAt": "2026-12-12T06:04:47.858Z"
+    },
+    {
+      "id": "hab-000-38",
+      "category": "ability",
+      "name": "A quem possa interessar",
+      "serial": "000-38",
+      "subtypes": [
+        "Zero"
+      ],
+      "effect": "No início da sua Fase de Espera: você pode adicionar uma carta Zero do seu baralho à sua mão.",
+      "image": "images/abilities/hab-000-38-dac5075e.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-12T06:22:09.046Z"
     }
   ]
 }
