@@ -1,0 +1,17 @@
+{
+  "id": "cam-000-36",
+  "category": "field",
+  "name": "Base Abandonada dos Zero",
+  "serial": "000-36",
+  "subtypes": [
+    "Zero"
+  ],
+  "effect": "Quando uma Unidade Zero for colocada em campo por Forma Adicional: cause 1 de dano direto ao PdV de ambos os jogadores.\n\nUma vez por turno: você pode designar uma Unidade Zero em seu cemitério ou exílio e uma Unidade Zero em seu campo; devolva a Unidade Zero em seu campo para a sua mão e, se isso acontecer, devolva a Unidade Zero designada em seu cemitério ou exílio para a sua mão.",
+  "arrows": {
+    "up": true,
+    "down": true
+  },
+  "image": "images/fields/cam-000-36-ded71a0c.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-12T05:50:38.806Z"
+}
