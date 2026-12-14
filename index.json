@@ -1,5 +1,5 @@
 {
-  "version": 1797229496971,
+  "version": 1797230006485,
   "cards": [
     {
       "id": "uni-000-11",
@@ -7,8 +7,7 @@
       "name": "Barril de Óleo",
       "serial": "000-11",
       "subtypes": [
-        "Construção Fixa",
-        "Zero"
+        "Construção Fixa"
       ],
       "effect": "Você pode ter qualquer número de Barril de Óleo no seu Baralho.\n\nVocê pode colocar esta unidade de forma adicional à partir da sua mão em uma zona apontada pela seta de posicionamento Seis, a Primeira dos Zero que você controla.\n\nQuando esta unidade for destruída: ela explode e causa 1 de dano a cada casa que ela aponta. Somente o oponente e as unidades que ele controla são afetados.\n\nSe outro Barril de Óleo sofrer dano causado por esta explosão, ele é imediatamente destruído e, ao ser destruído desta forma, explode, causando dano às casas que ele aponta igual à soma entre seu dano base (1) e o total de dano que ele sofreu com a explosão anterior.",
       "unlimited": true,
@@ -27,8 +26,8 @@
       ],
       "placeArrows": [],
       "image": "images/units/uni-000-11-4a817325.jpg",
-      "rev": 8,
-      "updatedAt": "2026-12-14T06:24:55.461Z"
+      "rev": 9,
+      "updatedAt": "2026-12-14T06:33:25.267Z"
     },
     {
       "id": "hab-000-12",
