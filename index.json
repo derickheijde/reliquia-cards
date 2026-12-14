@@ -1,5 +1,5 @@
 {
-  "version": 1797228915738,
+  "version": 1797228951959,
   "cards": [
     {
       "id": "uni-000-11",
@@ -453,7 +453,7 @@
       "subtypes": [
         "Autômato"
       ],
-      "effect": "Quando esta unidade entrar em campo: todas as unidades Autômato que você controlar que não sejam fichas ganham 1 PdS para cada outra unidade Autômato que você controlar no momento desta ativação.\n\nEsta unidade tem 1PdA adicional para cada unidade Autômato que você controlar em campo, além dela mesma.",
+      "effect": "Você só pode controlar uma Unidade com o nome Autômato #4 em campo.\n\nQuando esta unidade entrar em campo: todas as unidades Autômato que você controlar que não sejam fichas ganham 1 PdS para cada outra unidade Autômato que você controlar no momento desta ativação.\n\nEsta unidade tem 1PdA adicional para cada unidade Autômato que você controlar em campo, além dela mesma.",
       "range": "melee",
       "attack": 1,
       "health": 1,
@@ -464,8 +464,8 @@
         "S"
       ],
       "image": "images/units/uni-000-24-f68c1d51.jpg",
-      "rev": 2,
-      "updatedAt": "2026-12-12T06:49:13.502Z"
+      "rev": 3,
+      "updatedAt": "2026-12-14T06:15:50.400Z"
     },
     {
       "id": "hab-000-25",
