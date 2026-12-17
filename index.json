@@ -1,5 +1,5 @@
 {
-  "version": 1797340355431,
+  "version": 1797476020084,
   "cards": [
     {
       "id": "uni-000-11",
@@ -65,12 +65,13 @@
       "name": "Conto do Jardim Secreto",
       "serial": "000-09",
       "subtypes": [
-        "Conto"
+        "Conto",
+        "Jardim Secreto"
       ],
-      "effect": "Quando esta relíquia for vinculada a uma unidade: adicione uma carta Conto do seu baralho à sua mão.\n\n[Súbto] Remova 4 marcadores entre quaisquer marcadores que você controla: designe uma Unidade que você controla; mova-a para qualquer lugar no campo.",
+      "effect": "Quando esta Relíquia for vinculada a uma Unidade: adicione 2 contadores a esta Relíquia (máx. 2).\n\nRemova 2 contadores desta Relíquia: adicione uma carta Jardim Secreto do seu baralho à sua mão.",
       "image": "images/relics/rel-000-09-35fb9ccc.png",
-      "rev": 1,
-      "updatedAt": "2026-12-10T09:16:42.226Z"
+      "rev": 2,
+      "updatedAt": "2026-12-17T02:53:38.725Z"
     },
     {
       "id": "uni-000-04",
