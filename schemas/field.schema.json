@@ -1,0 +1,53 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Campo",
+    "type": "object",
+    "required": [
+        "id",
+        "category",
+        "name",
+        "serial",
+        "effect",
+        "image",
+        "arrows"
+    ],
+    "properties": {
+        "id": {
+            "type": "string"
+        },
+        "category": {
+            "const": "field"
+        },
+        "name": {
+            "type": "string",
+            "maxLength": 60
+        },
+        "serial": {
+            "type": "string"
+        },
+        "effect": {
+            "type": "string",
+            "maxLength": 800
+        },
+        "image": {
+            "type": "string"
+        },
+        "rev": {
+            "type": "integer"
+        },
+        "updatedAt": {
+            "type": "string"
+        },
+        "arrows": {
+            "type": "object",
+            "properties": {
+                "up": {
+                    "type": "boolean"
+                },
+                "down": {
+                    "type": "boolean"
+                }
+            }
+        }
+    }
+}
