@@ -7,8 +7,8 @@
     "Conto",
     "Jardim Secreto"
   ],
-  "effect": "Quando esta Relíquia for vinculada a uma Unidade: adicione 2 contadores a esta Relíquia (máx. 2).\n\nRemova 2 contadores desta Relíquia: adicione uma carta Jardim Secreto do seu baralho à sua mão.",
+  "effect": "Quando esta Relíquia for vinculada a uma Unidade: adicione 2 contadores a esta Relíquia (máx. 4).\n\nRemova 2 contadores desta Relíquia: adicione uma carta Jardim Secreto do seu baralho à sua mão.",
   "image": "images/relics/rel-000-09-35fb9ccc.png",
-  "rev": 2,
-  "updatedAt": "2026-12-17T02:53:38.725Z"
+  "rev": 3,
+  "updatedAt": "2026-12-18T10:31:46.291Z"
 }
