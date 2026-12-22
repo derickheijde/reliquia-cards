@@ -1,5 +1,5 @@
 {
-  "version": 1797906862469,
+  "version": 1797906896340,
   "cards": [
     {
       "id": "uni-000-11",
@@ -248,9 +248,9 @@
       "placeArrows": [
         "NE"
       ],
-      "image": "images/protagonists/pro-000-01-3fdfef88.png",
-      "rev": 1,
-      "updatedAt": "2026-12-10T14:28:02.869Z"
+      "image": "images/protagonists/pro-000-01-425835a2.jpg",
+      "rev": 2,
+      "updatedAt": "2026-12-22T02:34:55.127Z"
     },
     {
       "id": "pro-000-13",
