@@ -1,5 +1,5 @@
 {
-  "version": 1798074775257,
+  "version": 1798077224793,
   "cards": [
     {
       "id": "uni-000-11",
@@ -720,6 +720,17 @@
       "image": "images/abilities/hab-000-38-dac5075e.jpg",
       "rev": 3,
       "updatedAt": "2026-12-17T03:02:27.852Z"
+    },
+    {
+      "id": "rel-000-39",
+      "category": "relic",
+      "name": "Revólver Enferrujado",
+      "serial": "000-39",
+      "subtypes": [],
+      "effect": "Quando essa relíquia for vinculada a uma unidade: coloque 2 contadores nela (max. 5).\n\nUma vez por turno, você pode designar uma unidade em campo e remover qualquer número de contadores desta relíquia; cause dano igual ao valor de contadores removidos por esta ativação.",
+      "image": "images/relics/rel-000-39-6503d397.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-24T01:53:43.424Z"
     }
   ]
 }
