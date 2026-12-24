@@ -1,0 +1,11 @@
+{
+  "id": "hab-000-40",
+  "category": "ability",
+  "name": "Reposicionar",
+  "serial": "000-40",
+  "subtypes": [],
+  "effect": "Designe uma unidade em campo; rotacione para qualquer direção à sua escolha.",
+  "image": "images/abilities/hab-000-40-fba042d1.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-24T02:16:13.587Z"
+}
