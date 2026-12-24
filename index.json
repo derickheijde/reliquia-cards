@@ -1,5 +1,5 @@
 {
-  "version": 1798077224793,
+  "version": 1798078574775,
   "cards": [
     {
       "id": "uni-000-11",
@@ -731,6 +731,17 @@
       "image": "images/relics/rel-000-39-6503d397.jpg",
       "rev": 1,
       "updatedAt": "2026-12-24T01:53:43.424Z"
+    },
+    {
+      "id": "hab-000-40",
+      "category": "ability",
+      "name": "Reposicionar",
+      "serial": "000-40",
+      "subtypes": [],
+      "effect": "Designe uma unidade em campo; rotacione para qualquer direção à sua escolha.",
+      "image": "images/abilities/hab-000-40-fba042d1.jpg",
+      "rev": 1,
+      "updatedAt": "2026-12-24T02:16:13.587Z"
     }
   ]
 }
