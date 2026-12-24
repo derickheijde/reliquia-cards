@@ -1,0 +1,11 @@
+{
+  "id": "hab-000-41",
+  "category": "ability",
+  "name": "Revigorar",
+  "serial": "000-41",
+  "subtypes": [],
+  "effect": "Designe uma unidade em campo: restaure 2 PdS e, até o final do turno, aumente o PdS máximo em 2.",
+  "image": "images/abilities/hab-000-41-97ca03df.jpg",
+  "rev": 1,
+  "updatedAt": "2026-12-24T02:35:35.948Z"
+}
